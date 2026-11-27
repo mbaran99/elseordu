@@ -1,4 +1,5 @@
 User-agent: *
 Allow: /
+Disallow: /blog-kaynak/
 
 Sitemap: https://www.elseordumasajsalonu.com.tr/sitemap.xml
