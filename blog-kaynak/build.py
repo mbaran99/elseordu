@@ -150,7 +150,7 @@ def head(title, desc, url, keywords, schema, og_type="article"):
 
 
 FOOTER = f"""  <footer class="footer">
-    <strong>Else Masaj Salonu</strong> &middot; Yenimahalle Mah., Altınordu / Ordu<br>
+    <strong>Else Masaj Salonu</strong> &middot; İsmet Paşa Cd. No:22/2, Yenimahalle, Altınordu / Ordu<br>
     Her gün 12:00 - 23:00 (randevulu) &middot; <a href="{WA}">WhatsApp 0544 639 10 52</a><br>
     <a href="/">Ana Sayfa</a> &middot; <a href="/blog.html">Blog</a> &middot; <a href="https://www.instagram.com/elsespa52_/" rel="noopener" target="_blank">Instagram</a> &middot; <a href="https://share.google/6h75aym2h7Sm7IsgT" rel="noopener" target="_blank">Yol Tarifi</a><br>
     &copy; {date.today().year} Else Masaj Salonu Ordu
