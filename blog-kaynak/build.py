@@ -151,7 +151,7 @@ def head(title, desc, url, keywords, schema, og_type="article"):
 
 FOOTER = f"""  <footer class="footer">
     <strong>Else Masaj Salonu</strong> &middot; İsmet Paşa Cd. No:22/2, Yenimahalle, Altınordu / Ordu<br>
-    Her gün 12:00 - 23:00 (randevulu) &middot; <a href="{WA}">WhatsApp 0544 639 10 52</a><br>
+    Her gün 12:00 - 23:30 (randevulu) &middot; <a href="{WA}">WhatsApp 0544 639 10 52</a><br>
     <a href="/">Ana Sayfa</a> &middot; <a href="/blog.html">Blog</a> &middot; <a href="https://www.instagram.com/elsespa52_/" rel="noopener" target="_blank">Instagram</a> &middot; <a href="https://share.google/6h75aym2h7Sm7IsgT" rel="noopener" target="_blank">Yol Tarifi</a><br>
     &copy; {date.today().year} Else Masaj Salonu Ordu
   </footer>
@@ -203,7 +203,7 @@ def build_post(p, posts):
 {p["body"]}
       <div class="cta">
         <h2>Randevunuzu WhatsApp'tan alın</h2>
-        <p>Yenimahalle, Altınordu &middot; Her gün 12:00 - 23:00 &middot; Randevulu hizmet</p>
+        <p>Yenimahalle, Altınordu &middot; Her gün 12:00 - 23:30 &middot; Randevulu hizmet</p>
         <a class="btn" href="{WA}?text={wa_text}" onclick="return gtag_report_conversion(this.href);">WhatsApp ile Randevu</a>
         <a class="btn btn-maps" href="https://share.google/6h75aym2h7Sm7IsgT" target="_blank" rel="noopener">Yol Tarifi Al</a>
       </div>
